@@ -1,0 +1,2 @@
+,batch_size,l1_1,l1_2,l2_1,l2_2,dropout1,dropout2,kernel_size,pool_size,accuracy,rmse,mse,mean_error,roc_auc,precision,prevalence_adjusted_precision,r2
+Experiment Model,32,0.01,0.2,0.01,0.1,0.1,0.01,3,3,0.75,0.3979,0.1583,-0.1341,0.886,0.7993,0.6789,0.3245355804059893
