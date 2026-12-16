@@ -1,2 +1,2 @@
-,batch_size,patience,l1_1,l2_1,l1_2,l2_2,dropout1,dropout2,layers,accuracy,rmse,mse,mean_error,roc_auc,precision,prevalence_adjusted_precision,r2
-Baseline Model,32.0,8.0,0.01,0.2,0.01,0.1,0.1,0.01,3.0,0.625,0.5139,0.264,-0.1722,0.1621,0.2552,-0.1916,-0.12658563636623943
+,batch_size,patience,l1_1,l2_1,l1_2,l2_2,dropout1,dropout2,layers,accuracy,mse,roc_auc,precision,prevalence_adjusted_precision,r2
+Baseline Model,32.0,8.0,0.01,0.2,0.0,0.1,0.1,0.0,3.0,0.7885,0.155,0.8923,0.7984,0.6775,0.3385
