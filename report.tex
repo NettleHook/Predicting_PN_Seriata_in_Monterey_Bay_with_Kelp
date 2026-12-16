@@ -6,6 +6,7 @@
 \pagecolor{white}
 \color{black}
 \usepackage{booktabs}
+
 \usepackage{pgfplotstable}
 \pgfplotsset{compat=newest}
 
@@ -20,7 +21,6 @@
   columns/prevalence_adjusted_precision/.style={column name={Prev.-adj.\ precision}, fixed, fixed zerofill, precision=4},
   columns/r2/.style={column name={$R^2$}, fixed, fixed zerofill, precision=4},
 }
-
 
 \title{Predicting Psuedo Nitzschia Seriata Bloom in Monterey Bay Using Kelp Canopy Landsat Data}
 \author{Catharina Castillo}
@@ -52,6 +52,7 @@ In experimental work done in Maine, environmentally realistic concentrations of 
 Most current models predict\cite{sylvers2025inhibition} \textit{Pn} abundance or bloom occurrence rather than DA directly, since toxin levels are harder to predict from environmental variables. DA concentration is typically measured chemically or by examining shellfish \cite{sylvers2025inhibition}, while molecular methods identify which \textit{Pn} species are present, so we can estimate via the concentration of those species known to be toxic \cite{brunson2024molecular}. \textit{Pn} abundance is therefore used as an indirect proxy: higher cell counts generally indicate higher toxin risk, though the amount of DA per cell varies widely with species composition and growth conditions. 
 
 	Our model will be focused on predicting \textit{Pn seriata} HABs in Monterey Bay. \nameref{sec:data} will go into detail about the data used and the output variable. \nameref{sec:methods} will go over the models, software, and hardware used. \nameref{sec:results} will go over the difference in performance between a baseline model that doesn't include any kelp data, and our final kelp model which introduces the kelp data. Finally, \nameref{sec:discussion} will go over the implications of the results and any limitations with our experiment.
+	A github repository holds project code, processed data, and details about replicating the project.\footnote{\url{https://github.com/NettleHook/Predicting_PN_Seriata_in_Monterey_Bay_with_Kelp}}
 
 \section{Data}
 \label{sec:data}
